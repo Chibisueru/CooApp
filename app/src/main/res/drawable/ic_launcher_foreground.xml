@@ -3,13 +3,26 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Orbit -->
+    <group android:rotation="-25" android:pivotX="54" android:pivotY="54">
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#4FAACB"
+            android:strokeAlpha="0.7"
+            android:strokeWidth="2"
+            android:pathData="M23,54 a31,11 0 1,0 62,0 a31,11 0 1,0 -62,0" />
+    </group>
+    <!-- C -->
     <path
         android:fillColor="#00000000"
-        android:strokeColor="#0B3B8C"
+        android:strokeColor="#0B84AE"
         android:strokeWidth="9"
         android:strokeLineCap="round"
-        android:pathData="M67.4,40.6 A19,19 0 1,0 67.4,67.4" />
+        android:pathData="M65,43 A15.5,15.5 0 1,0 65,65" />
     <path
-        android:fillColor="#3A6FD8"
-        android:pathData="M72,54 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+        android:fillColor="#F55431"
+        android:pathData="M81,41.5 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path
+        android:fillColor="#075E7D"
+        android:pathData="M27.5,66 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
 </vector>
