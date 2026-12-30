@@ -1,5 +1,10 @@
 # CooApp (unofficial Android client for CooSpace)
 
+[<img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Chibisueru/CooApp)
+[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="54">](https://flutterhex.com/fdroid/repo?fingerprint=EE6FEF6EC23445861EC0107227437107D6BDE2D4D4A6F69C238A873F0AE85205)
+
+The F-Droid button adds my repo, `https://flutterhex.com/fdroid/repo` (fingerprint `EE6FEF6EC23445861EC0107227437107D6BDE2D4D4A6F69C238A873F0AE85205`), which has all my Android apps. Both get you updates automatically.
+
 Material You (Material 3 + dynamic color) client for SZTE's CooSpace 5.
 
 > **Note:** CooApp is built for SZTE (University of Szeged, https://unics.szte.hu/). You can change
